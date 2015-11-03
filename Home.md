@@ -1,0 +1,1 @@
+HTTP lib suggestion : https://github.com/hyperium/hyper (TODO check dependencies)
